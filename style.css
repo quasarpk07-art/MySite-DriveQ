@@ -1,0 +1,1095 @@
+/* DriveQ — учебный landing page. HTML + CSS, без JavaScript. */
+:root {
+    --ink: #111315;
+    --muted: #777d82;
+    --paper: #f4f4f1;
+    --lime: #c7f36b;
+    --line: rgba(255, 255, 255, .15);
+    --dark: #15191b
+}
+
+* {
+    box-sizing: border-box
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 82px
+}
+
+body {
+    margin: 0;
+    font-family: "Manrope", Arial, sans-serif;
+    color: var(--ink);
+    background: var(--paper)
+}
+
+a {
+    color: inherit;
+    text-decoration: none
+}
+
+.container {
+    width: min(1160px, calc(100% - 48px));
+    margin: 0 auto
+}
+
+.site-header {
+    height: 82px;
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(17, 19, 21, .96);
+    backdrop-filter: blur(14px);
+    color: #fff;
+    border-bottom: 1px solid rgba(255, 255, 255, .08)
+}
+
+.nav-wrap {
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 26px
+}
+
+.logo {
+    font-size: 25px;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    color: #fff
+}
+
+.logo span {
+    color: var(--lime)
+}
+
+.logo i {
+    color: var(--lime);
+    font-style: normal
+}
+
+.main-nav {
+    display: flex;
+    gap: 28px;
+    margin-left: auto
+}
+
+.main-nav a,
+.nav-phone {
+    font-size: 12px;
+    color: #c5c8c9;
+    transition: color .2s
+}
+
+.main-nav a:hover,
+.nav-phone:hover {
+    color: var(--lime)
+}
+
+.nav-phone {
+    font-weight: 700;
+    color: #fff
+}
+
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 17px 22px;
+    background: var(--lime);
+    color: #141714;
+    font-size: 12px;
+    font-weight: 800;
+    border: 0;
+    transition: transform .2s, background .2s;
+    cursor: pointer
+}
+
+.button:hover {
+    transform: translateY(-3px);
+    background: #d8ff8a
+}
+
+.button span {
+    font-size: 18px;
+    line-height: 10px
+}
+
+.button-small {
+    padding: 13px 16px;
+    font-size: 11px;
+    gap: 13px
+}
+
+.screen {
+    min-height: calc(100vh - 82px)
+}
+
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background: #171c1f;
+    color: #fff;
+    min-height: 720px
+}
+
+.hero-bg {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, rgba(8, 12, 14, .91) 0%, rgba(8, 12, 14, .65) 43%, rgba(8, 12, 14, .08) 100%), linear-gradient(0deg, rgba(8, 12, 14, .75), transparent 40%), url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=2200&q=88") center 55%/cover;
+    transform: scale(1.015)
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    padding-top: 68px;
+    padding-bottom: 50px
+}
+
+.eyebrow {
+    font-size: 10px;
+    letter-spacing: 2.1px;
+    font-weight: 800;
+    color: var(--lime);
+    margin: 0 0 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px
+}
+
+.eyebrow-line {
+    width: 28px;
+    height: 1px;
+    background: var(--lime)
+}
+
+.hero h1 {
+    font-size: clamp(54px, 8.5vw, 112px);
+    line-height: .98;
+    letter-spacing: -7px;
+    margin: 0;
+    font-weight: 800
+}
+
+.hero h1 span {
+    color: var(--lime)
+}
+
+.hero-copy {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #d0d4d5;
+    margin: 27px 0 30px
+}
+
+.hero-actions {
+    display: flex;
+    align-items: center;
+    gap: 30px
+}
+
+.text-link {
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff
+}
+
+.text-link span {
+    color: var(--lime);
+    margin-left: 8px;
+    font-size: 17px
+}
+
+.hero-bottom {
+    display: flex;
+    gap: 55px;
+    align-items: flex-end;
+    margin-top: 100px;
+    border-top: 1px solid var(--line);
+    padding-top: 23px;
+    max-width: 680px
+}
+
+.hero-bottom div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px
+}
+
+.hero-bottom strong {
+    font-size: 25px
+}
+
+.hero-bottom span {
+    font-size: 10px;
+    color: #aeb5b6
+}
+
+.hero-bottom p {
+    font-size: 9px;
+    line-height: 1.7;
+    letter-spacing: 1.5px;
+    color: #aeb5b6;
+    margin: 0 0 3px auto
+}
+
+.hero-label {
+    position: absolute;
+    right: 28px;
+    bottom: 40px;
+    writing-mode: vertical-rl;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: rgba(255, 255, 255, .65)
+}
+
+.hero-label span {
+    color: var(--lime)
+}
+
+.section-pad {
+    padding: 115px 0
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 54px
+}
+
+.dark-eyebrow {
+    color: #6b8f31
+}
+
+.section-heading h2,
+.booking-copy h2 {
+    font-size: clamp(42px, 5vw, 66px);
+    line-height: 1.04;
+    letter-spacing: -3.8px;
+    margin: 0;
+    font-weight: 800
+}
+
+.section-heading h2 span,
+.booking-copy h2 span {
+    color: #8aa94d
+}
+
+.section-intro {
+    max-width: 340px;
+    color: #747b7c;
+    font-size: 13px;
+    line-height: 1.9;
+    margin: 0 0 5px
+}
+
+.car-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px
+}
+
+.car-card {
+    background: #fff;
+    padding: 12px 12px 20px;
+    box-shadow: 0 10px 35px rgba(20, 25, 20, .035);
+    transition: transform .25s
+}
+
+.car-card:hover {
+    transform: translateY(-7px)
+}
+
+.car-image {
+    height: 210px;
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    filter: saturate(.88)
+}
+
+.car-bmw {
+    background-image: url("https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=900&q=85")
+}
+
+.car-mercedes {
+    background-image: url("https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85")
+}
+
+.car-porsche {
+    background-image: url("https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85")
+}
+
+.car-tag {
+    position: absolute;
+    top: 13px;
+    left: 13px;
+    background: var(--lime);
+    padding: 7px 10px;
+    font-size: 8px;
+    font-weight: 800;
+    letter-spacing: 1px
+}
+
+.car-info {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    gap: 10px;
+    padding: 20px 8px 13px
+}
+
+.car-type {
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: #89908e;
+    margin: 0 0 7px;
+    font-weight: 800
+}
+
+.car-info h3 {
+    font-size: 19px;
+    margin: 0;
+    letter-spacing: -.7px
+}
+
+.price {
+    text-align: right;
+    font-size: 9px;
+    color: #777;
+    white-space: nowrap
+}
+
+.price b {
+    display: block;
+    color: #171a18;
+    font-size: 17px
+}
+
+.price small {
+    font-size: 9px
+}
+
+.car-specs {
+    display: flex;
+    gap: 8px;
+    padding: 13px 8px;
+    border-top: 1px solid #eceeeb;
+    border-bottom: 1px solid #eceeeb
+}
+
+.car-specs span {
+    font-size: 9px;
+    color: #747b78;
+    background: #f4f5f2;
+    padding: 7px 9px
+}
+
+.card-link {
+    display: flex;
+    justify-content: space-between;
+    padding: 17px 8px 0;
+    font-size: 11px;
+    font-weight: 800
+}
+
+.card-link span {
+    font-size: 17px;
+    color: #83a744
+}
+
+.fine-print {
+    font-size: 9px;
+    color: #999;
+    margin: 18px 0 0
+}
+
+.benefits-section,
+.reviews-section {
+    background: var(--dark);
+    color: #fff
+}
+
+.light-heading .section-intro {
+    color: #a5abad
+}
+
+.light-heading h2 span {
+    color: var(--lime)
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    border-top: 1px solid var(--line);
+    border-bottom: 1px solid var(--line)
+}
+
+.benefit-card {
+    position: relative;
+    padding: 28px 22px 30px 0;
+    min-height: 260px;
+    border-right: 1px solid var(--line)
+}
+
+.benefit-card:not(:first-child) {
+    padding-left: 22px
+}
+
+.benefit-card:last-child {
+    border-right: 0
+}
+
+.benefit-number {
+    font-size: 9px;
+    color: #788083;
+    letter-spacing: 1px
+}
+
+.benefit-icon {
+    font-size: 32px;
+    color: var(--lime);
+    margin: 28px 0 20px
+}
+
+.benefit-card h3 {
+    font-size: 17px;
+    line-height: 1.4;
+    margin: 0 0 13px;
+    letter-spacing: -.4px
+}
+
+.benefit-card p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #9da5a5;
+    margin: 0;
+    max-width: 220px
+}
+
+.steps-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: stretch
+}
+
+.steps-list {
+    border-top: 1px solid #dfe1dc
+}
+
+.step-item {
+    display: grid;
+    grid-template-columns: 42px 1fr 20px;
+    gap: 18px;
+    align-items: start;
+    padding: 25px 0;
+    border-bottom: 1px solid #dfe1dc
+}
+
+.step-item>span {
+    font-size: 11px;
+    font-weight: 800;
+    color: #8aa94d
+}
+
+.step-item h3 {
+    font-size: 18px;
+    margin: 0 0 8px
+}
+
+.step-item p {
+    font-size: 11px;
+    line-height: 1.8;
+    color: #777f7b;
+    margin: 0;
+    max-width: 390px
+}
+
+.step-item>b {
+    font-size: 17px;
+    color: #8aa94d
+}
+
+.steps-photo {
+    min-height: 390px;
+    position: relative;
+    background: linear-gradient(0deg, rgba(0, 0, 0, .5), transparent 50%), url("https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=85") center/cover
+}
+
+.photo-caption {
+    position: absolute;
+    bottom: 22px;
+    left: 24px;
+    right: 24px;
+    display: flex;
+    justify-content: space-between;
+    color: #fff;
+    font-size: 9px;
+    letter-spacing: 1.5px
+}
+
+.photo-caption b {
+    color: var(--lime)
+}
+
+.review-rating {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end
+}
+
+.review-rating strong {
+    font-size: 48px;
+    line-height: 1
+}
+
+.review-rating span {
+    color: var(--lime);
+    letter-spacing: 4px;
+    margin: 8px 0
+}
+
+.review-rating small {
+    font-size: 9px;
+    color: #9da5a5
+}
+
+.review-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px
+}
+
+.review-card {
+    padding: 28px;
+    background: #202629;
+    border: 1px solid rgba(255, 255, 255, .08);
+    min-height: 245px;
+    display: flex;
+    flex-direction: column
+}
+
+.featured-review {
+    background: #292f31;
+    border-color: rgba(199, 243, 107, .35)
+}
+
+.stars {
+    color: var(--lime);
+    letter-spacing: 3px;
+    font-size: 12px
+}
+
+.review-card>p {
+    font-size: 12px;
+    line-height: 1.9;
+    color: #d0d5d4;
+    margin: 22px 0 25px
+}
+
+.review-author {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: auto
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    background: #394247;
+    color: var(--lime);
+    font-size: 10px;
+    font-weight: 800
+}
+
+.review-author b,
+.review-author small {
+    display: block
+}
+
+.review-author b {
+    font-size: 10px
+}
+
+.review-author small {
+    font-size: 9px;
+    color: #929b9b;
+    margin-top: 4px
+}
+
+.light-note {
+    color: #737d7d
+}
+
+.booking-section {
+    background: var(--lime)
+}
+
+.booking-layout {
+    display: grid;
+    grid-template-columns: 1fr 430px;
+    gap: 80px;
+    align-items: center
+}
+
+.booking-copy .eyebrow {
+    color: #344a1c
+}
+
+.booking-copy h2 span {
+    color: #526f2b
+}
+
+.booking-copy>p:not(.eyebrow) {
+    font-size: 13px;
+    line-height: 1.9;
+    color: #445039;
+    max-width: 390px;
+    margin: 24px 0 34px
+}
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 9px
+}
+
+.contact-details a {
+    font-size: 15px;
+    font-weight: 800
+}
+
+.contact-details span {
+    font-size: 10px;
+    color: #596c40;
+    margin-top: 4px
+}
+
+.booking-form {
+    background: #fff;
+    padding: 34px 35px;
+    box-shadow: 0 20px 50px rgba(35, 55, 15, .12)
+}
+
+.booking-form h3 {
+    font-size: 23px;
+    margin: 0 0 7px;
+    letter-spacing: -1px
+}
+
+.booking-form>p {
+    font-size: 11px;
+    color: #7e8580;
+    margin: 0 0 24px
+}
+
+.booking-form label {
+    display: block;
+    font-size: 8px;
+    letter-spacing: 1.2px;
+    font-weight: 800;
+    color: #68706a;
+    margin: 15px 0 7px
+}
+
+.booking-form label span {
+    font-weight: 500;
+    letter-spacing: 0;
+    text-transform: none;
+    color: #a2a8a2
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    font: inherit;
+    font-size: 11px;
+    padding: 12px 13px;
+    border: 1px solid #e1e5de;
+    background: #fafbf8;
+    outline: none;
+    border-radius: 0;
+    color: #242925
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    border-color: #8aa94d
+}
+
+.booking-form textarea {
+    resize: vertical;
+    min-height: 75px
+}
+
+.form-button {
+    width: 100%;
+    margin-top: 19px
+}
+
+.form-privacy {
+    display: block;
+    font-size: 8px;
+    line-height: 1.6;
+    color: #9ba19b;
+    margin-top: 12px
+}
+
+.site-footer {
+    background: #111517;
+    color: #fff;
+    padding: 28px 0 20px
+}
+
+.footer-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 25px;
+    border-bottom: 1px solid var(--line)
+}
+
+.footer-logo {
+    font-size: 23px
+}
+
+.footer-top p {
+    font-size: 9px;
+    letter-spacing: 1.5px;
+    color: #858e8e
+}
+
+.footer-top>a:last-child {
+    font-size: 10px;
+    color: var(--lime)
+}
+
+.footer-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 18px;
+    font-size: 9px;
+    color: #7f8888
+}
+
+.footer-bottom div {
+    display: flex;
+    gap: 20px
+}
+
+.footer-bottom a:hover {
+    color: var(--lime)
+}
+
+@media(max-width:900px) {
+    .main-nav {
+        gap: 14px
+    }
+
+    .main-nav a {
+        font-size: 10px
+    }
+
+    .nav-phone {
+        display: none
+    }
+
+    .booking-layout {
+        gap: 35px;
+        grid-template-columns: 1fr 390px
+    }
+
+    .hero h1 {
+        letter-spacing: -4px
+    }
+
+    .benefit-card {
+        padding-right: 14px
+    }
+
+    .benefit-card:not(:first-child) {
+        padding-left: 14px
+    }
+}
+
+@media(max-width:680px) {
+    .container {
+        width: min(100% - 34px, 520px)
+    }
+
+    .site-header {
+        height: auto;
+        min-height: 70px
+    }
+
+    .nav-wrap {
+        min-height: 70px;
+        flex-wrap: wrap;
+        padding: 13px 0;
+        gap: 12px
+    }
+
+    .logo {
+        font-size: 22px
+    }
+
+    .main-nav {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        gap: 20px;
+        padding: 5px 0 2px
+    }
+
+    .main-nav a {
+        white-space: nowrap
+    }
+
+    .button-small {
+        padding: 11px 12px
+    }
+
+    .hero {
+        min-height: 700px
+    }
+
+    .hero-bg {
+        background-position: 60% center
+    }
+
+    .hero-content {
+        padding-top: 70px
+    }
+
+    .hero h1 {
+        font-size: clamp(49px, 13vw, 76px);
+        letter-spacing: -3.8px
+    }
+
+    .hero-copy {
+        font-size: 12px
+    }
+
+    .hero-bottom {
+        gap: 22px;
+        margin-top: 80px
+    }
+
+    .hero-bottom strong {
+        font-size: 21px
+    }
+
+    .hero-bottom p {
+        display: none
+    }
+
+    .hero-label {
+        display: none
+    }
+
+    .section-pad {
+        padding: 76px 0
+    }
+
+    .section-heading {
+        display: block;
+        margin-bottom: 34px
+    }
+
+    .section-heading h2,
+    .booking-copy h2 {
+        font-size: 47px;
+        letter-spacing: -2.7px
+    }
+
+    .section-intro {
+        margin-top: 20px
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr;
+        gap: 16px
+    }
+
+    .car-image {
+        height: 230px
+    }
+
+    .benefit-grid {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .benefit-card {
+        min-height: 235px;
+        padding: 22px 14px 22px 0;
+        border-bottom: 1px solid var(--line)
+    }
+
+    .benefit-card:not(:first-child) {
+        padding-left: 14px
+    }
+
+    .benefit-card:nth-child(2) {
+        border-right: 0
+    }
+
+    .benefit-card:nth-child(3),
+    .benefit-card:nth-child(4) {
+        border-bottom: 0
+    }
+
+    .benefit-icon {
+        margin: 20px 0 13px
+    }
+
+    .benefit-card h3 {
+        font-size: 15px
+    }
+
+    .benefit-card p {
+        font-size: 10px
+    }
+
+    .steps-layout {
+        grid-template-columns: 1fr;
+        gap: 25px
+    }
+
+    .steps-photo {
+        min-height: 280px
+    }
+
+    .review-rating {
+        align-items: flex-start;
+        margin-top: 25px
+    }
+
+    .review-grid {
+        grid-template-columns: 1fr
+    }
+
+    .review-card {
+        min-height: 210px
+    }
+
+    .booking-layout {
+        grid-template-columns: 1fr;
+        gap: 35px
+    }
+
+    .booking-form {
+        padding: 27px 22px
+    }
+
+    .footer-top {
+        flex-wrap: wrap;
+        gap: 15px
+    }
+
+    .footer-top p {
+        order: 3;
+        width: 100%;
+        margin: 0
+    }
+
+    .footer-bottom {
+        flex-wrap: wrap;
+        gap: 12px
+    }
+
+    .footer-bottom div {
+        width: 100%
+    }
+}
+
+@media(prefers-reduced-motion:reduce) {
+    html {
+        scroll-behavior: auto
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition: none !important
+    }
+}
+
+.response-page {
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px;
+    background: var(--paper)
+}
+
+.response-card {
+    width: min(560px, 100%);
+    background: #fff;
+    padding: 48px;
+    box-shadow: 0 20px 60px rgba(20, 25, 20, .08)
+}
+
+.response-logo {
+    display: inline-block;
+    background: #111517;
+    padding: 10px 14px;
+    margin-bottom: 42px
+}
+
+.response-card h1 {
+    font-size: clamp(34px, 7vw, 54px);
+    line-height: 1.05;
+    letter-spacing: -2px;
+    margin: 0 0 16px
+}
+
+.response-card>p:not(.eyebrow) {
+    font-size: 14px;
+    line-height: 1.8;
+    color: #69716c;
+    margin: 0 0 28px
+}
+
+@media(max-width:600px) {
+    .response-card {
+        padding: 30px 24px
+    }
+}
+
+
+/* Сообщения интерактивной формы */
+.form-status {
+    display: none;
+    margin: 14px 0 0;
+    padding: 12px 14px;
+    font-size: 11px;
+    line-height: 1.6;
+    border-left: 3px solid #6f9634;
+    background: #f1f7e9;
+    color: #344a1c
+}
+
+.form-status.is-visible {
+    display: block
+}
+
+.form-status.is-error {
+    border-left-color: #b84b42;
+    background: #fff0ee;
+    color: #8c2f28
+}
